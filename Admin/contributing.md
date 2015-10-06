@@ -18,9 +18,10 @@ Before you add to the `master` branch first pull to see if there are any changes
 git pull wiki master
 ```
 
-Then you can push it to the wiki using:
+Then you can push it to the main repo and wiki using:
 
 ```bash
+git push
 git push wiki master
 ```
 
