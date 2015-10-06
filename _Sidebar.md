@@ -1,3 +1,4 @@
+[[Home]]
 - Basics
     - [[What is coding]]
 - Frontend
