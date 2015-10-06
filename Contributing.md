@@ -1,4 +1,8 @@
-To add new documentation to the wiki, please follow the steps below.
+To add new pages to the wiki, please follow the steps below.
+
+### Making new pages
+
+If you create a new page or section, be sure to edit and update the sidebar. Pages can be referenced with `[[pagename]]`
 
 ### Adding the wiki remote
 
